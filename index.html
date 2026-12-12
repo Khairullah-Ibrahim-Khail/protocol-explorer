@@ -4,16 +4,21 @@
     <meta charset="UTF-8" />
     
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Protocol Explorer — انټرنېټ څنګه کار کوي؟ (پښتو)</title>
+    <title>Protocol Explorer — د کمپیوټري شبکو پروتوکولونه په پښتو | Networking Lessons in Pashto</title>
     <meta
       name="description"
-      content="Watch the internet work, packet by packet. Interactive lessons on HTTP, HTTPS, TCP, UDP, IP, DNS, DHCP, ICMP, SMTP, POP3, IMAP, FTP, SSH and TLS, with every packet decoded byte by byte. In Afghan Pashto and English."
+      content="د کمپیوټري شبکو او انټرنېټ پروتوکولونو تعاملي لوستونه په پښتو ژبه: HTTP، HTTPS، TCP، UDP، IP، DNS، DHCP، TLS، SSH او نور؛ هر پاکټ په انځوریز ډول وګورئ. Free interactive networking lessons in Afghan Pashto and English: watch every packet of HTTP, TCP, DNS and TLS."
     />
+    <meta
+      name="keywords"
+      content="پښتو, پښتو زده کړه, کمپیوټري شبکې, د شبکې زده کړه, شبکه, انټرنېټ, پروتوکول, د انټرنېټ پروتوکولونه, پاکټ, کمپیوټر ساینس, افغانستان, کابل, پوهنتون, Pashto, Pashto computer science, networking in Pashto, learn networking, computer networks, network protocols, internet protocols, OSI model, TCP/IP, HTTP, HTTPS, HTTP/2, HTTP/3, QUIC, TCP, UDP, IP, IPv4, DNS, DHCP, ICMP, ARP, TLS, SSH, FTP, SMTP, POP3, IMAP, WebSocket, MQTT, gRPC, packet inspector, Afghanistan"
+    />
+    <meta name="robots" content="index, follow" />
     <meta name="author" content="Dilum Sanjaya" />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#fdfdfe" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)" />
-    <link rel="canonical" href="https://khairullah-ibrahim-khail.github.io/protocol-explorer/" />
+    <link rel="canonical" href="https://protocol-explorer-nine.vercel.app/" />
     <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
@@ -21,11 +26,11 @@
 
     <!-- sharing: the card is public/og.png (drawn by scripts/brand-assets.mjs) -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Protocol Explorer" />
-    <meta property="og:title" content="Protocol Explorer · Learn how the internet works" />
-    <meta property="og:description" content="Watch the internet work, packet by packet: interactive lessons from DNS and TCP to TLS, with every packet decoded byte by byte." />
-    <meta property="og:url" content="https://khairullah-ibrahim-khail.github.io/protocol-explorer/" />
-    <meta property="og:image" content="https://khairullah-ibrahim-khail.github.io/protocol-explorer/og.png" />
+    <meta property="og:site_name" content="Protocol Explorer · پښتو" />
+    <meta property="og:title" content="Protocol Explorer — د کمپیوټري شبکو پروتوکولونه په پښتو" />
+    <meta property="og:description" content="د HTTP، TCP، DNS، TLS او نورو پروتوکولونو تعاملي لوستونه په پښتو؛ هر پاکټ په انځوریز ډول وګورئ. Interactive networking lessons in Afghan Pashto and English." />
+    <meta property="og:url" content="https://protocol-explorer-nine.vercel.app/" />
+    <meta property="og:image" content="https://protocol-explorer-nine.vercel.app/og.png" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -34,23 +39,29 @@
     <meta property="og:locale:alternate" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:creator" content="@DilumSanjaya" />
-    <meta name="twitter:title" content="Protocol Explorer · Learn how the internet works" />
-    <meta name="twitter:description" content="Watch the internet work, packet by packet: interactive lessons from DNS and TCP to TLS, with every packet decoded byte by byte." />
-    <meta name="twitter:image" content="https://khairullah-ibrahim-khail.github.io/protocol-explorer/og.png" />
+    <meta name="twitter:title" content="Protocol Explorer — د کمپیوټري شبکو پروتوکولونه په پښتو" />
+    <meta name="twitter:description" content="د HTTP، TCP، DNS، TLS او نورو پروتوکولونو تعاملي لوستونه په پښتو. Interactive networking lessons in Afghan Pashto and English." />
+    <meta name="twitter:image" content="https://protocol-explorer-nine.vercel.app/og.png" />
     <meta name="twitter:image:alt" content="Protocol Explorer: a network diagram with a TLS Server Hello packet travelling from the internet to a laptop's router." />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "WebApplication",
-        "name": "Protocol Explorer",
-        "url": "https://khairullah-ibrahim-khail.github.io/protocol-explorer/",
-        "description": "Interactive lessons on how internet protocols work, with every packet decoded byte by byte.",
+        "name": "Protocol Explorer — پښتو",
+        "alternateName": ["Protocol Explorer Pashto", "د کمپیوټري شبکو پروتوکولونه په پښتو"],
+        "url": "https://protocol-explorer-nine.vercel.app/",
+        "description": "د کمپیوټري شبکو او انټرنېټ پروتوکولونو تعاملي لوستونه په پښتو ژبه. Interactive lessons on how internet protocols work, in Afghan Pashto and English, with every packet decoded byte by byte.",
+        "keywords": "پښتو, کمپیوټري شبکې, د شبکې زده کړه, انټرنېټ, پروتوکول, Pashto, networking, computer networks, network protocols, TCP/IP, HTTP, TCP, UDP, DNS, DHCP, TLS, Afghanistan",
         "applicationCategory": "EducationalApplication",
+        "educationalUse": "Interactive lessons",
+        "learningResourceType": "Interactive simulation",
+        "about": ["Computer networks", "Internet protocols", "TCP/IP"],
         "operatingSystem": "Any",
         "inLanguage": ["ps", "en"],
         "isAccessibleForFree": true,
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "author": { "@type": "Person", "name": "Dilum Sanjaya", "url": "https://x.com/DilumSanjaya" }
+        "author": { "@type": "Person", "name": "Dilum Sanjaya", "url": "https://x.com/DilumSanjaya" },
+        "translator": { "@type": "Person", "name": "Khairullah Ibrahim Khail", "url": "https://github.com/Khairullah-Ibrahim-Khail" }
       }
     </script>
 

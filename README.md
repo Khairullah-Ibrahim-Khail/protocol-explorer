@@ -11,7 +11,9 @@ An interactive, visual learning tool for computer networking protocols, packet l
 
 ## 🌐 Live Site
 
-👉 **[https://khairullah-ibrahim-khail.github.io/protocol-explorer/](https://khairullah-ibrahim-khail.github.io/protocol-explorer/)**
+👉 **[https://protocol-explorer-nine.vercel.app/](https://protocol-explorer-nine.vercel.app/)**
+
+Mirror on GitHub Pages: [https://khairullah-ibrahim-khail.github.io/protocol-explorer/](https://khairullah-ibrahim-khail.github.io/protocol-explorer/)
 
 The site opens in Pashto (right-to-left). English is available from the language menu.
 
