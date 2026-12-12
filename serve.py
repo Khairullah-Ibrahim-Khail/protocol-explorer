@@ -38,7 +38,7 @@ def run():
     
     url = f"http://localhost:{port}"
     print(f"========================================================")
-    print(f"  کاوشگر پروتکل‌های اینترنت (نسخه فارسی) در حال اجراست")
+    print(f"  Protocol Explorer — پښتو نسخه چلېږي (Pashto edition)")
     print(f"  Protocol Explorer running at: {url}")
     print(f"========================================================")
     print(f"Serving files from: {os.getcwd()}")

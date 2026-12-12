@@ -1,6 +1,6 @@
 // Builds the Afghan Pashto (ps) language module, assets/ps.js.
 //
-// Pipeline (same shape as Persian, see build_fa_module.js):
+// Pipeline:
 //   chunk_N.json (English source keys)  +  chunk_N_ps.json (Pashto)
 //     -> translations_ps.json           (merged, checked)
 //     -> assets/ps.js                   (strings + patterns + shared bidi post-processor)

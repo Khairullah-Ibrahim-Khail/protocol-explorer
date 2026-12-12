@@ -14,14 +14,8 @@ async function testLanguageSwitchingDirect() {
   await new Promise(r => setTimeout(r, 1000));
 
   const testLangs = [
-    { code: 'fa', name: 'Persian' },
-    { code: 'en', name: 'English' },
-    { code: 'ar', name: 'Arabic' },
-    { code: 'es', name: 'Spanish' },
-    { code: 'fr', name: 'French' },
-    { code: 'de', name: 'German' },
-    { code: 'zh', name: 'Chinese' },
-    { code: 'ja', name: 'Japanese' }
+    { code: 'ps', name: 'Pashto' },
+    { code: 'en', name: 'English' }
   ];
 
   for (const lang of testLangs) {

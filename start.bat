@@ -2,8 +2,8 @@
 chcp 65001 > nul
 cd /d "%~dp0"
 echo ========================================================
-echo    کاوشگر تعاملی پروتکل‌های اینترنت (نسخه فارسی)
-echo    Protocol Explorer - Persian Edition
+echo    Protocol Explorer - پښتو نسخه
+echo    Protocol Explorer - Afghan Pashto Edition
 echo ========================================================
 echo.
 
@@ -13,7 +13,7 @@ if %errorlevel% equ 0 (
     goto end
 )
 
-echo پایتون در سیستم یافت نشد، تلاش برای اجرا با Node...
+echo Python ونه موندل شو؛ د Node.js په مرسته هڅه کېږي...
 where npx >nul 2>nul
 if %errorlevel% equ 0 (
     start http://localhost:8000
@@ -21,7 +21,7 @@ if %errorlevel% equ 0 (
     goto end
 )
 
-echo خطا: پایتون یا Node.js در سیستم یافت نشد.
+echo تېروتنه: Python یا Node.js ونه موندل شو.
 pause
 
 :end

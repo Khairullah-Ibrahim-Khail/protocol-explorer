@@ -14,7 +14,7 @@ async function testLangSwitch() {
   await new Promise(r => setTimeout(r, 1000));
 
   // Function to switch language via select element
-  const testLangs = ['fa', 'en', 'ar', 'es', 'ja', 'zh'];
+  const testLangs = ['ps', 'en'];
 
   for (const lang of testLangs) {
     console.log(`\nTesting language switch to: ${lang}`);
