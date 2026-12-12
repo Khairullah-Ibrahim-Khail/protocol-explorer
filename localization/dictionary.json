@@ -42,7 +42,7 @@
     "ps": "د HTTP/2 پر بنسټ د چټکو RPC غوښتنو لېږد"
   },
   "TCP & TLS 1.3 Handshake": {
-    "ps": "د TCP او TLS 1.3 د اړیکې جوړولو پړاوونه"
+    "ps": "د TCP او TLS 1.3 د اړیکې جوړول (Handshake)"
   },
   "Establishes secure transport with h2 ALPN": {
     "ps": "د h2 ALPN په مرسته خوندي لېږد برابروي"
@@ -57,7 +57,7 @@
     "ps": "په یوه اړیکه کې څو هممهاله بهیرونه (1، 3، 5)"
   },
   "Client requests HTML, CSS, and Image simultaneously": {
-    "ps": "کلاینټ په یو وخت کې د HTML، CSS او انځور غوښتنه کوي"
+    "ps": "غوښتونکی (Client) په یو وخت کې د HTML، CSS او انځور غوښتنه کوي"
   },
   "Server Interleaved Data & Packet Loss": {
     "ps": "سرور د څو بهیرونو معلومات ګډ لېږي؛ یو پاکټ ورکېږي"
@@ -75,13 +75,13 @@
     "ps": "د RST_STREAM په وسیله د بهیر لغوه کول"
   },
   "Client cancels Stream 5 without closing TCP connection": {
-    "ps": "کلاینټ بهیر 5 لغوه کوي، خو TCP اړیکه نه تړي"
+    "ps": "غوښتونکی (Client) بهیر 5 لغوه کوي، خو TCP اړیکه نه تړي"
   },
   "1-RTT QUIC Handshake": {
-    "ps": "د QUIC اړیکه په یوه تګ او راتګ کې جوړول (1-RTT)"
+    "ps": "د QUIC د اړیکې جوړول (Handshake) په یوه تګ او راتګ کې (1-RTT)"
   },
   "Cryptographic handshake completed over UDP in 1 RTT": {
-    "ps": "د UDP له لارې د کوډ شوې اړیکې جوړول په یوه تګ او راتګ کې بشپړېږي"
+    "ps": "د UDP له لارې د کوډ شوې اړیکې جوړول (Handshake) په یوه تګ او راتګ (Round trip) کې بشپړېږي"
   },
   "Concurrent QUIC Streams": {
     "ps": "د QUIC هممهاله بهیرونه"
@@ -99,7 +99,7 @@
     "ps": "د هر بهیر جلا بیا لېږل"
   },
   "Only missing stream data is resent with new packet number": {
-    "ps": "یوازې ورکه شوې ډیټا د نوې پاکټ شمېرې په کارولو بیا لېږل کېږي"
+    "ps": "یوازې ورک شوي معلومات د نوې پاکټ شمېرې په کارولو بیا لېږل کېږي"
   },
   "Network Switch & Migration": {
     "ps": "د شبکې بدلون او د اړیکې لېږد"
@@ -108,22 +108,22 @@
     "ps": "له Wi-Fi څخه 4G ته د IP پتې له بدلېدو سره سره اړیکه نه پرې کېږي"
   },
   "WebSocket Upgrade Handshake": {
-    "ps": "WebSocket ته د اوښتو د اړیکې جوړولو پړاو"
+    "ps": "WebSocket ته د اوښتو لپاره د اړیکې جوړول (Handshake)"
   },
   "HTTP/1.1 101 Switching Protocols upgrade": {
     "ps": "د HTTP/1.1 د 101 Switching Protocols ځواب له لارې پروتوکول بدلول"
   },
   "Client Masked Frame": {
-    "ps": "د کلاینټ پټ شوی فریم (Masked)"
+    "ps": "د غوښتونکي (Client) پټ شوی فریم (Masked)"
   },
   "Client frame XOR-masked for proxy cache security": {
-    "ps": "د پراکسي د کیش د خوندیتوب لپاره د کلاینټ فریم د XOR په وسیله پټېږي"
+    "ps": "د پراکسي د حافظې (Cache) د خوندیتوب لپاره د غوښتونکي (Client) فریم د XOR په وسیله پټېږي"
   },
   "Server Unmasked Broadcast": {
     "ps": "د سرور ښکاره فریم (Unmasked)"
   },
   "Server pushes real-time event to client": {
-    "ps": "سرور په ژوندۍ بڼه پېښه کلاینټ ته لېږي"
+    "ps": "سرور په ژوندۍ بڼه پېښه غوښتونکي (Client) ته لېږي"
   },
   "Heartbeat Ping Loss": {
     "ps": "د ژوندي ساتلو Ping ورکېدل"
@@ -177,7 +177,7 @@
     "ps": "د پېښو ژوندی بهیر"
   },
   "Server pushes structured events with ID and data": {
-    "ps": "سرور د پېژندشمېرې (ID) او ډیټا لرونکې منظمې پېښې لېږي"
+    "ps": "سرور د پېژندشمېرې (ID) او معلوماتو لرونکې منظمې پېښې لېږي"
   },
   "Proxy Idle Drop": {
     "ps": "پراکسي د بې‌کاره اړیکې پرې کول"
@@ -243,7 +243,7 @@
     "ps": "ټاکلې وروستۍ موده پای ته ورسېده (Deadline Exceeded)"
   },
   "Timeout triggers client RST_STREAM and code 4 status": {
-    "ps": "د وخت پای ته رسېدل کلاینټ اړ باسي چې RST_STREAM ولېږي او د 4 حالت کوډ وښيي"
+    "ps": "د وخت پای ته رسېدل غوښتونکی (Client) اړ باسي چې RST_STREAM ولېږي او د 4 حالت کوډ وښيي"
   },
   "Active Streams": {
     "ps": "فعال بهیرونه"
@@ -258,7 +258,7 @@
     "ps": "د لېږد د پروتوکول کمزوري"
   },
   "Handshake Time": {
-    "ps": "د اړیکې جوړولو وخت"
+    "ps": "د اړیکې جوړولو (Handshake) وخت"
   },
   "Connection Migration": {
     "ps": "د اړیکې لېږد"
@@ -279,7 +279,7 @@
     "ps": "د اړیکې د تړلو پړاو"
   },
   "Header Overhead": {
-    "ps": "د سرلیک اضافي لګښت"
+    "ps": "د سرلیک (Header) اضافي لګښت"
   },
   "Delivery Guarantee": {
     "ps": "د پیغام د رسېدو ضمانت"
@@ -345,10 +345,10 @@
     "ps": "WebSocket د یوې TCP اړیکې له لارې دوامداره او دوه‌اړخیزه هممهاله اړیکه برابروي. دا اړیکه د HTTP/1.1 د Upgrade پړاو له لارې پیلېږي. وروسته د اړیکې هر لوری هر وخت متني یا باینري فریمونه لېږلای شي، او د دې لېږد اضافي لګښت ډېر لږ وي."
   },
   "MQTT is an ultra-lightweight publish/subscribe messaging protocol designed for battery-powered IoT devices and high-latency or constrained networks. It features a tiny 2-byte header, 3 QoS delivery guarantees, and a Last Will mechanism.": {
-    "ps": "MQTT یو ډېر سپک د پیغامونو پروتوکول دی چې د خپرولو او ګډون پر بنسټ کار کوي. دا د هغو IoT وسایلو لپاره جوړ شوی چې په بیټرۍ چلېږي او په ورو یا محدودو شبکو کې کار کوي. سرلیک یې یوازې ۲ بایټه دی، د خدمت د کیفیت (QoS) درې کچې لري او د Last Will ځانګړنه هم پکې شته."
+    "ps": "MQTT یو ډېر سپک د پیغامونو پروتوکول دی چې د خپرولو او ګډون پر بنسټ کار کوي. دا د هغو IoT وسایلو لپاره جوړ شوی چې په بیټرۍ چلېږي او په ورو یا محدودو شبکو کې کار کوي. سرلیک (Header) یې یوازې 2 بایټه دی، د خدمت د کیفیت (QoS) درې کچې لري او د Last Will ځانګړنه هم پکې شته."
   },
   "Server-Sent Events (SSE) allows a server to push asynchronous text updates to the client over a persistent HTTP connection. Browsers use the built-in EventSource API, which includes automatic reconnection and stream resumption via Last-Event-ID.": {
-    "ps": "Server-Sent Events (SSE) سرور ته دا وړتیا ورکوي چې د یوې پرانیستې HTTP اړیکې له لارې کلاینټ ته متني تازه معلومات ولېږي. براوزرونه د EventSource له جوړ شوي API څخه کار اخلي. دا API د اړیکې د پرې کېدو پر مهال په خپله بیا نښلي او د Last-Event-ID له لارې د پېښو لېږد له هماغه ځایه بیا پیلوي."
+    "ps": "Server-Sent Events (SSE) سرور ته دا وړتیا ورکوي چې د یوې پرانیستې HTTP اړیکې له لارې غوښتونکي (Client) ته متني تازه معلومات ولېږي. براوزرونه د EventSource له جوړ شوي API څخه کار اخلي. دا API د اړیکې د پرې کېدو پر مهال په خپله بیا نښلي او د Last-Event-ID له لارې د پېښو لېږد له هماغه ځایه بیا پیلوي."
   },
   "Chunked transfer encoding is a streaming mechanism in HTTP/1.1 where data is sent as a series of size-prefixed chunks rather than needing an upfront Content-Length header. This enables immediate streaming for database results, file generation, and LLM responses.": {
     "ps": "Chunked transfer encoding په HTTP/1.1 کې د معلوماتو د بهیري لېږد یوه طریقه ده. په دې طریقه کې معلومات په پرله‌پسې ټوټو کې لېږل کېږي او د هرې ټوټې اندازه تر هغې مخکې لیکل کېږي؛ نو سرور اړ نه دی چې له پیله د ټول ځواب اندازه په Content-Length کې وښيي. له دې لارې د ډېټابېس پایلې، د جوړېدو په حال کې فایلونه او د LLM ځوابونه هماغه شېبه لېږل کېدای شي چې چمتو کېږي."
@@ -381,22 +381,22 @@
     "ps": "HTTP/2 د HTML، CSS او انځورونو معلومات په جلا بهیرونو کې ګډ لېږل. خو کله چې د TCP یو پاکټ ورک شو، ټول بهیرونه ودرېدل، تر څو TCP ورک شوی پاکټ بېرته ترلاسه کړي. دې حالت ته د TCP د کتار د سر بندښت ویل کېږي."
   },
   "HTTP/3 established encryption in a single round-trip over UDP. When a packet was lost on Stream 4, Stream 0 continued rendering without delay. Switching from Wi-Fi to 4G required no reconnect due to Connection IDs.": {
-    "ps": "HTTP/3 د UDP له لارې په یوه تګ او راتګ کې خوندي اړیکه جوړه کړه. کله چې د بهیر 4 یو پاکټ ورک شو، بهیر 0 بې له ځنډه خپل معلومات لېږدول او پاڼه یې ښکاره کوله. له Wi-Fi څخه 4G ته د شبکې د بدلولو پر مهال هم بیا نښلېدو ته اړتیا نه وه، ځکه QUIC اړیکه د Connection ID له مخې پېژني."
+    "ps": "HTTP/3 د UDP له لارې په یوه تګ او راتګ (Round trip) کې خوندي اړیکه جوړه کړه. کله چې د بهیر 4 یو پاکټ ورک شو، بهیر 0 بې له ځنډه خپل معلومات لېږدول او پاڼه یې ښکاره کوله. له Wi-Fi څخه 4G ته د شبکې د بدلولو پر مهال هم بیا نښلېدو ته اړتیا نه وه، ځکه QUIC اړیکه د Connection ID له مخې پېژني."
   },
   "WebSocket transformed an HTTP connection into a continuous two-way stream. Client masking protected intermediary caches, heartbeat pings detected silent disconnects, and exponential backoff restored the link.": {
-    "ps": "WebSocket د HTTP اړیکه په یوه دوامداره دوه‌اړخیز بهیر بدلوي. د کلاینټ د فریمونو پټول (Masking) د منځګړو کیشونو د ناوړه کارونې مخه نیسي، د ژوندي ساتلو Ping پیغامونه د اړیکې چوپ پرې کېدل معلوموي او د ځنډ په تدریجي زیاتولو سره بیا نښلېدل اړیکه بېرته جوړوي."
+    "ps": "WebSocket د HTTP اړیکه په یوه دوامداره دوه‌اړخیز بهیر بدلوي. د غوښتونکي (Client) د فریمونو پټول (Masking) د منځګړو حافظو (Caches) د ناوړه کارونې مخه نیسي، د ژوندي ساتلو Ping پیغامونه د اړیکې چوپ پرې کېدل معلوموي او د ځنډ په تدریجي زیاتولو سره بیا نښلېدل اړیکه بېرته جوړوي."
   },
   "The IoT sensor connected with CleanSession=0 and published sensor readings. When PUBACK was lost, the client retransmitted with DUP=1 to guarantee delivery. Last Will and Testament ensured instant alert on broker disconnection.": {
-    "ps": "د IoT سنسر له CleanSession=0 سره ونښلېد او د سنسر لوستنې یې خپرې کړې. کله چې PUBACK ورک شو، کلاینټ هماغه پیغام د DUP=1 نښې په لرلو بیا ولېږه، څو د رسېدو ډاډ ترلاسه کړي. د Last Will and Testament ځانګړنه دا باوري کوي چې د بروکر له اړیکې پرې کېدو سره سم نور ګډونوال خبر شي."
+    "ps": "د IoT سنسر له CleanSession=0 سره ونښلېد او د سنسر لوستنې یې خپرې کړې. کله چې PUBACK ورک شو، غوښتونکي (Client) هماغه پیغام د DUP=1 نښې په لرلو بیا ولېږه، څو د رسېدو ډاډ ترلاسه کړي. د Last Will and Testament ځانګړنه دا باوري کوي چې د بروکر له اړیکې پرې کېدو سره سم نور ګډونوال خبر شي."
   },
   "The server pushed real-time ticker events over a single HTTP stream. When a middlebox dropped the idle connection, the browser EventSource reconnected after 3 seconds with Last-Event-ID: 101, recovering missed events automatically.": {
-    "ps": "سرور د یوې HTTP اړیکې له لارې د بیو د بدلون ژوندۍ پېښې لېږلې. کله چې یوې منځګړې وسیلې بې‌کاره پاتې شوې اړیکه پرې کړه، د براوزر EventSource درې ثانیې وروسته د Last-Event-ID: 101 سرلیک په لېږلو په خپله بیا ونښلېد. په دې توګه هغه پېښې هم بېرته ترلاسه شوې چې د اړیکې د پرې کېدو پر مهال پاتې شوې وې."
+    "ps": "سرور د یوې HTTP اړیکې له لارې د بیو د بدلون ژوندۍ پېښې لېږلې. کله چې یوې منځګړې وسیلې بې‌کاره پاتې شوې اړیکه پرې کړه، د براوزر EventSource درې ثانیې وروسته د Last-Event-ID: 101 سرلیک (Header) په لېږلو په خپله بیا ونښلېد. په دې توګه هغه پېښې هم بېرته ترلاسه شوې چې د اړیکې د پرې کېدو پر مهال پاتې شوې وې."
   },
   "The server began transmitting immediately as data was generated. When an intermediate chunk was lost, TCP retransmitted to maintain stream integrity. The stream ended with a terminal zero-byte chunk and a trailing cryptographic checksum.": {
     "ps": "سرور د معلوماتو د جوړېدو له هماغې شېبې لېږل پیل کړل او د ټول ځواب تر چمتو کېدو یې انتظار ونه کړ. کله چې یوه منځنۍ ټوټه ورکه شوه، TCP هغه بېرته ولېږله، څو د معلوماتو ترتیب او بشپړتیا وساتل شي. بهیر په صفر اوږدوالي وروستۍ ټوټه پای ته رسېږي او ورپسې د معلوماتو د بشپړتیا د کتلو لپاره کوډ شوی چک‌سم راځي."
   },
   "The client invoked a typed RPC over HTTP/2. gRPC serialized parameters with Protocol Buffers into compact binary bytes. When an error occurred, the server returned canonical status code 5 (NOT_FOUND) directly in HTTP/2 trailers without rebuilding headers.": {
-    "ps": "کلاینټ د HTTP/2 له لارې د ټاکلي ډول RPC غوښتنه وکړه. gRPC د Protocol Buffers په مرسته پارامترونه په لنډو باینري معلوماتو واړول. کله چې تېروتنه رامنځته شوه، سرور د 5 معیاري حالت کوډ (NOT_FOUND) د HTTP/2 په وروستیو سرلیکونو (Trailers) کې ولېږه؛ د اصلي سرلیکونو بیا جوړولو ته اړتیا نه وه."
+    "ps": "غوښتونکي (Client) د HTTP/2 له لارې د ټاکلي ډول RPC غوښتنه وکړه. gRPC د Protocol Buffers په مرسته پارامترونه په لنډو باینري معلوماتو واړول. کله چې تېروتنه رامنځته شوه، سرور د 5 معیاري حالت کوډ (NOT_FOUND) د HTTP/2 په وروستیو سرلیکونو (Trailers) کې ولېږه؛ د اصلي سرلیکونو (Headers) بیا جوړولو ته اړتیا نه وه."
   },
   "Stream ends with 0\r\n and cryptographic checksum": {
     "ps": "بهیر په 0\\r\\n او یو کوډي چک‌سم پای ته رسېږي"
@@ -405,49 +405,49 @@
     "ps": "مخکې له دې چې HTTP/2 پیل شي، براوزر لومړی یوه TCP اړیکه جوړوي او بیا یې په TLS 1.3 خوندي کوي. د TLS په خبرو کې براوزر ALPN ته h2 وايي، یعنې: «زه HTTP/2 پېژنم.» سرور هم مني."
   },
   "Client sends the 24-byte HTTP/2 connection preface followed by a SETTINGS frame on Stream 0. The server confirms with a SETTINGS ACK.": {
-    "ps": "اوس HTTP/2 خبرې پیلېږي. کلاینټ یوه 24 بایټه سریزه لېږي چې ښيي HTTP/2 کاروي، او ورپسې په بهیر 0 کې یو SETTINGS فریم چې خپل تنظیمات پکې وايي. سرور په SETTINGS ACK وايي: «ومنل.»"
+    "ps": "اوس HTTP/2 خبرې پیلېږي. غوښتونکی (Client) یوه 24 بایټه سریزه لېږي چې ښيي HTTP/2 کاروي، او ورپسې په بهیر 0 کې یو SETTINGS فریم چې خپل تنظیمات پکې وايي. سرور په SETTINGS ACK وايي: «ومنل.»"
   },
   "Unlike HTTP/1.1 which needed multiple TCP connections, HTTP/2 sends 3 distinct HEADERS frames over the same connection concurrently on odd-numbered streams (1, 3, 5).": {
     "ps": "په HTTP/1.1 کې به د درې فایلونو لپاره یا درې اړیکې پکار وې، یا به یو پسې بل انتظار و. خو HTTP/2 درې واړه غوښتنې (HEADERS فریمونه) په هماغه یوه اړیکه کې په یو وخت لېږي، هره یوه په خپل بهیر کې (1، 3، 5)."
   },
   "The server interleaves data chunks from all 3 streams. Stream 1 (HTML) and Stream 5 (Image) arrive safely, but the TCP packet carrying Stream 3 (CSS) is dropped by router congestion.": {
-    "ps": "سرور د درې واړو بهیرونو ډیټا سره ګډه لېږي. بهیر 1 (HTML) او بهیر 5 (انځور) روغ رسېږي، خو هغه TCP پاکټ چې بهیر 3 (CSS) یې وړ، د روټر د ګڼې ګوڼې له امله ورکېږي."
+    "ps": "سرور د درې واړو بهیرونو معلومات سره ګډ لېږي. بهیر 1 (HTML) او بهیر 5 (انځور) روغ رسېږي، خو هغه TCP پاکټ چې بهیر 3 (CSS) یې وړ، د روټر د ګڼې ګوڼې له امله ورکېږي."
   },
   "Even though Stream 5 was completely received by the client's network card, the operating system TCP stack cannot pass it to the browser because TCP requires in-order byte delivery! All streams are stalled until Stream 3 is retransmitted.": {
-    "ps": "دلته د HTTP/2 کمزوري ښکاري: بهیر 5 په بشپړه توګه د کلاینټ تر کارت رسېدلی، خو د عامل سیستم TCP برخه یې براوزر ته نه شي ورکولای، ځکه TCP بایټونه یوازې په ترتیب سپاري! نو ټول بهیرونه تر هغه ولاړ وي چې د بهیر 3 ورک شوی پاکټ بیا راشي."
+    "ps": "دلته د HTTP/2 کمزوري ښکاري: بهیر 5 په بشپړه توګه د غوښتونکي (Client) تر کارت رسېدلی، خو د عامل سیستم TCP برخه یې براوزر ته نه شي ورکولای، ځکه TCP بایټونه یوازې په ترتیب سپاري! نو ټول بهیرونه تر هغه ولاړ وي چې د بهیر 3 ورک شوی پاکټ بیا راشي."
   },
   "The user navigated away before the full image was needed. The client issues a RST_STREAM frame with error code CANCEL (0x8). The server stops sending image data immediately while keeping the TCP connection open for other streams.": {
-    "ps": "کاروونکي د انځور له بشپړېدو مخکې بله پاڼه پرانیسته، نو انځور ته نوره اړتیا نشته. کلاینټ یو RST_STREAM فریم د CANCEL (0x8) کوډ سره لېږي. سرور سمدستي د انځور لېږل دروي، خو TCP اړیکه نه تړي؛ نور بهیرونه پرې روان پاتې کېږي."
+    "ps": "کاروونکي د انځور له بشپړېدو مخکې بله پاڼه پرانیسته، نو انځور ته نوره اړتیا نشته. غوښتونکی (Client) یو RST_STREAM فریم د CANCEL (0x8) کوډ سره لېږي. سرور سمدستي د انځور لېږل دروي، خو TCP اړیکه نه تړي؛ نور بهیرونه پرې روان پاتې کېږي."
   },
   "Client sends a QUIC Initial datagram over UDP port 443 carrying TLS 1.3 Client Hello. No separate TCP handshake is required. Encryption and transport parameters are negotiated simultaneously.": {
-    "ps": "په QUIC کې جلا TCP لاس ورکولو ته اړتیا نشته. کلاینټ د UDP پر 443 پورټ یو Initial ډیټاګرام لېږي، او د TLS 1.3 Client Hello همدې کې دی. یعنې اړیکه جوړول او کوډ کول په یو ځل کېږي، او وخت سپمېږي."
+    "ps": "په QUIC کې د TCP جلا د اړیکې جوړولو (Handshake) ته اړتیا نشته. غوښتونکی (Client) د UDP پر 443 پورټ یو Initial ډیټاګرام لېږي، او د TLS 1.3 Client Hello همدې کې دی. یعنې اړیکه جوړول او کوډ کول په یو ځل کېږي، او وخت سپمېږي."
   },
   "Client requests HTML on Stream 0 and Image on Stream 4 in 1-RTT short-header packets. In QUIC, each stream is tracked independently by the transport layer.": {
-    "ps": "کلاینټ په بهیر 0 کې HTML او په بهیر 4 کې انځور غواړي. توپیر دا دی چې په QUIC کې د لېږد پوړ هر بهیر جلا څاري؛ د یوه بهیر ستونزه د بل بهیر لار نه بندوي."
+    "ps": "غوښتونکی (Client) په بهیر 0 کې HTML او په بهیر 4 کې انځور غواړي. توپیر دا دی چې په QUIC کې د لېږد پوړ هر بهیر جلا څاري؛ د یوه بهیر ستونزه د بل بهیر لار نه بندوي."
   },
   "The UDP packet carrying Stream 4 (Image) is lost. In TCP, this would freeze Stream 0 from reaching the browser. In QUIC over UDP, Stream 0 is delivered and rendered immediately with ZERO delay!": {
     "ps": "هغه UDP پاکټ چې بهیر 4 (انځور) یې وړ، ورکېږي. په TCP کې به همدې ورکېدو بهیر 0 هم ودراوه. خو دلته بهیر 0 سمدستي رسېږي او پاڼه ښودل کېږي، یوه شېبه ځنډ هم نه کوي! همدا د HTTP/3 لویه ګټه ده."
   },
   "Client acknowledges Stream 0 with a QUIC ACK frame. Server detects missing packet #4 and retransmits Stream 4 data under a NEW packet number (#5). QUIC never reuses packet numbers.": {
-    "ps": "کلاینټ په QUIC ACK فریم وايي چې بهیر 0 رسېدلی. سرور پوهېږي چې څلورم پاکټ نه دی رسېدلی، او د بهیر 4 ډیټا بیا لېږي، خو له نوې پاکټ شمېرې (#5) سره. QUIC هېڅکله یوه شمېره دوه ځله نه کاروي، څو معلومه وي چې کوم ځواب د کوم پاکټ دی."
+    "ps": "غوښتونکی (Client) په QUIC ACK فریم وايي چې بهیر 0 رسېدلی. سرور پوهېږي چې څلورم پاکټ نه دی رسېدلی، او د بهیر 4 معلومات بیا لېږي، خو له نوې پاکټ شمېرې (#5) سره. QUIC هېڅکله یوه شمېره دوه ځله نه کاروي، څو معلومه وي چې کوم ځواب د کوم پاکټ دی."
   },
   "Client laptop leaves Wi-Fi and connects to 4G Cellular (IP changes from 192.168.1.105 to 10.42.18.90). In TCP this would crash the connection. QUIC sends PATH_CHALLENGE using the same Connection ID and migrates seamlessly!": {
     "ps": "لپټاپ له Wi-Fi څخه وځي او موبایلي 4G ته وصلېږي، نو IP یې له 192.168.1.105 څخه 10.42.18.90 ته بدلېږي. په TCP کې به اړیکه پرې شوې وای، ځکه TCP اړیکه د IP له مخې پېژني. خو QUIC اړیکه د Connection ID له مخې پېژني: په هماغه ID یو PATH_CHALLENGE لېږي، نوې لار ازمايي، او اړیکه پرته له ستونزې روانه پاتې کېږي!"
   },
   "Client sends an HTTP/1.1 GET with Upgrade: websocket and a random base64 Sec-WebSocket-Key. Server computes the SHA-1 response hash and returns HTTP 101 Switching Protocols.": {
-    "ps": "WebSocket د یوې عادي HTTP غوښتنې په بڼه پیلېږي. کلاینټ GET لېږي او پکې وايي Upgrade: websocket، یعنې «راځه چې WebSocket ته واوړو»، او یوه تصادفي کیلي (Sec-WebSocket-Key) هم ورسره لېږي. سرور له همدې کیلي یو SHA-1 هش جوړوي، څو ثابته کړي چې رښتیا WebSocket پېژني، او HTTP 101 Switching Protocols ځواب ورکوي."
+    "ps": "WebSocket د یوې عادي HTTP غوښتنې په بڼه پیلېږي. غوښتونکی (Client) GET لېږي او پکې وايي Upgrade: websocket، یعنې «راځه چې WebSocket ته واوړو»، او یوه تصادفي کیلي (Sec-WebSocket-Key) هم ورسره لېږي. سرور له همدې کیلي یو SHA-1 هش جوړوي، څو ثابته کړي چې رښتیا WebSocket پېژني، او HTTP 101 Switching Protocols ځواب ورکوي."
   },
   "Client sends text 'Hello Server!'. Under RFC 6455, every client-to-server frame MUST be XOR masked using a 4-byte random key to prevent malicious cache poisoning on transparent proxies.": {
-    "ps": "کلاینټ د 'Hello Server!' متن لېږي. د RFC 6455 له مخې، هر فریم چې له کلاینټ څخه سرور ته ځي، باید د یوې 4 بایټه تصادفي کیلي په مرسته په XOR پټ شي. دا د امنیت لپاره دی: په لاره کې ځینې پراکسي سرورونه به بل ډول ګمراه شي او ناوړه ډیټا به په کیش کې خوندي کړي."
+    "ps": "غوښتونکی (Client) د 'Hello Server!' متن لېږي. د RFC 6455 له مخې، هر فریم چې له غوښتونکي څخه سرور ته ځي، باید د یوې 4 بایټه تصادفي کیلي په مرسته په XOR پټ شي. دا د امنیت لپاره دی: په لاره کې ځینې پراکسي سرورونه به بل ډول ګمراه شي او ناوړه معلومات به په حافظه (Cache) کې خوندي کړي."
   },
   "Server pushes an asynchronous event without being prompted. Server-to-client frames are NEVER masked, keeping overhead to just 2 bytes.": {
-    "ps": "اوس سرور پرته له دې چې څوک ترې وغواړي، یوه پېښه کلاینټ ته لېږي؛ همدا د WebSocket ځواک دی. هغه فریمونه چې له سرور څخه کلاینټ ته ځي نه پټېږي، نو اضافي بار یې یوازې 2 بایټه دی."
+    "ps": "اوس سرور پرته له دې چې څوک ترې وغواړي، یوه پېښه غوښتونکي (Client) ته لېږي؛ همدا د WebSocket ځواک دی. هغه فریمونه چې له سرور څخه غوښتونکي ته ځي نه پټېږي، نو اضافي بار یې یوازې 2 بایټه دی."
   },
   "To verify the TCP connection is still alive through NATs and firewalls, client sends a Ping frame (opcode 0x9). The router drops it, triggering a client heartbeat timeout.": {
-    "ps": "کله ناکله یوه اړیکه په چوپه خوله مړه شي او هېڅوک خبر نه شي. د دې لپاره کلاینټ وخت په وخت یو Ping فریم (opcode 0x9) لېږي، څو وګوري چې اړیکه لا ژوندۍ ده. دا ځل روټر Ping غورځوي، ځواب نه راځي، او د کلاینټ د زړه درزا وخت پوره کېږي."
+    "ps": "کله ناکله یوه اړیکه په چوپه خوله مړه شي او هېڅوک خبر نه شي. د دې لپاره غوښتونکی (Client) وخت په وخت یو Ping فریم (opcode 0x9) لېږي، څو وګوري چې اړیکه لا ژوندۍ ده. دا ځل روټر Ping غورځوي، ځواب نه راځي، او د غوښتونکي د زړه درزا وخت پوره کېږي."
   },
   "Client detects dead socket, applies exponential backoff, re-establishes WebSocket, and finally closes the session cleanly with a Close frame (opcode 0x8, code 1000).": {
-    "ps": "کلاینټ پوهېږي چې اړیکه مړه ده. سمدستي بیا هڅه نه کوي، بلکې هر ځل یو څه ډېر انتظار باسي (exponential backoff)، څو پر سرور بار رانه شي. بیا WebSocket له سره جوړوي، او په پای کې ناسته په یو Close فریم (opcode 0x8، کوډ 1000) په ارامۍ تړي."
+    "ps": "غوښتونکی (Client) پوهېږي چې اړیکه مړه ده. سمدستي بیا هڅه نه کوي، بلکې هر ځل یو څه ډېر انتظار باسي (exponential backoff)، څو پر سرور بار رانه شي. بیا WebSocket له سره جوړوي، او په پای کې ناسته په یو Close فریم (opcode 0x8، کوډ 1000) په ارامۍ تړي."
   },
   "IoT sensor opens TCP connection to broker on port 1883. It sends CONNECT with CleanSession=0 (resumes saved subscriptions) and registers a Last Will and Testament (LWT) topic.": {
     "ps": "د IoT سنسر له بروکر سره پر 1883 پورټ TCP اړیکه جوړوي. CONNECT لېږي او پکې CleanSession=0 وايي، یعنې «پخواني ګډونونه مې په یاد ولره.» ورسره یوه «وروستۍ وصیت» (Last Will and Testament، LWT) هم ثبتوي: که سنسر ناڅاپه پرې شو، بروکر دا پیغام نورو ته ورسوي."
@@ -468,7 +468,7 @@
     "ps": "براوزر new EventSource('/events') چلوي، یعنې «له دې ځایه پېښې راته راوړه.» دا یوه HTTP GET غوښتنه لېږي او وايي Accept: text/event-stream. سرور په 200 OK ځواب ورکوي او اړیکه خلاصه ساتي."
   },
   "Server pushes events formatted as lines (id, event, data) delimited by double newlines. Client browser fires onmessage handlers.": {
-    "ps": "اوس سرور هر کله چې نوې خبره وي، یوه پېښه لېږي. هره پېښه څو کرښې ده (id، event، data)، او پېښې یو له بل په یوه تشه کرښه جلا کېږي. د کلاینټ براوزر د هرې پېښې لپاره د onmessage کوډ چلوي."
+    "ps": "اوس سرور هر کله چې نوې خبره وي، یوه پېښه لېږي. هره پېښه څو کرښې ده (id، event، data)، او پېښې یو له بل په یوه تشه کرښه جلا کېږي. د غوښتونکي (Client) براوزر د هرې پېښې لپاره د onmessage کوډ چلوي."
   },
   "During a quiet trading period with no price changes, an intermediate proxy times out the idle TCP connection and drops the socket.": {
     "ps": "په بازار کې یو وخت چوپتیا ده او بیې نه بدلېږي، نو پر اړیکه هېڅ نه ځي. یوه منځګړې پراکسي ګوري چې اړیکه ډېر وخت چوپه ده، فکر کوي کار یې خلاص شوی، او پرې یې کوي."
@@ -477,31 +477,31 @@
     "ps": "دلته د SSE ښه والی ښکاري: د براوزر EventSource له یوه لنډ ځنډ وروسته پخپله بیا وصلېږي، او سرور ته وايي چې وروستۍ پېښه یې 101 وه (Last-Event-ID: 101). سرور سمدستي له ID: 102 څخه دوام ورکوي، او هېڅ پېښه نه ورکېږي!"
   },
   "Client requests an export of dynamically generated user records. Since the server does not know the final payload size, it responds with Transfer-Encoding: chunked instead of Content-Length.": {
-    "ps": "کلاینټ د کاروونکو ریکارډونه غواړي چې همدا اوس له ډېټابېس څخه راوتل کېږي. سرور نه پوهېږي چې ټول ځواب به څومره لوی وي، نو Content-Length نه شي ویلای. پر ځای یې وايي Transfer-Encoding: chunked، یعنې «ځواب به ټوټه ټوټه درشي.»"
+    "ps": "غوښتونکی (Client) د کاروونکو ریکارډونه غواړي چې همدا اوس له ډېټابېس څخه راوتل کېږي. سرور نه پوهېږي چې ټول ځواب به څومره لوی وي، نو Content-Length نه شي ویلای. پر ځای یې وايي Transfer-Encoding: chunked، یعنې «ځواب به ټوټه ټوټه درشي.»"
   },
   "The server sends the first 26 bytes of JSON preceded by hex size 1A (26 in decimal) and CRLF. The client parses chunk 1 immediately while the database query continues.": {
-    "ps": "سرور لومړۍ ټوټه لېږي: د JSON 26 بایټه. د ټوټې په سر یې اندازه په هېکس لیکلې ده: 1A، چې په عادي شمېرو 26 کېږي، او ورپسې CRLF. کلاینټ لومړۍ ټوټه سمدستي لولي، په داسې حال کې چې ډېټابېس لا نور ریکارډونه راباسي."
+    "ps": "سرور لومړۍ ټوټه لېږي: د JSON 26 بایټه. د ټوټې په سر یې اندازه په هېکس لیکلې ده: 1A، چې په عادي شمېرو 26 کېږي، او ورپسې CRLF. غوښتونکی (Client) لومړۍ ټوټه سمدستي لولي، په داسې حال کې چې ډېټابېس لا نور ریکارډونه راباسي."
   },
   "Server sends Chunk 2 (size 24 hex = 36 bytes), but the packet is lost. The client TCP layer stalls the application stream, triggers a retransmission via SACK, and restores byte order.": {
-    "ps": "سرور دویمه ټوټه لېږي (هېکس اندازه 24، یعنې 36 بایټه)، خو پاکټ ورکېږي. اپلېکېشن په دې نه خبرېږي: د کلاینټ TCP پوړ انتظار باسي، په SACK سره ورک شوی پاکټ بیا غواړي، او کله چې راشي، بایټونه په سم ترتیب اپلېکېشن ته ورکوي."
+    "ps": "سرور دویمه ټوټه لېږي (هېکس اندازه 24، یعنې 36 بایټه)، خو پاکټ ورکېږي. اپلېکېشن په دې نه خبرېږي: د غوښتونکي (Client) TCP پوړ انتظار باسي، په SACK سره ورک شوی پاکټ بیا غواړي، او کله چې راشي، بایټونه په سم ترتیب اپلېکېشن ته ورکوي."
   },
   "In chunked encoding, HTTP headers (200 OK) have already been sent! If the database crashes mid-stream, the server CANNOT change status to 500. It must abort the TCP connection with TCP RST to signal payload corruption.": {
-    "ps": "دلته د ټوټه ټوټه لېږد یوه ستونزه ښکاري: هېډرونه (200 OK) لا دمخه تللي دي! که ډېټابېس د بهیر په منځ کې ولوېږي، سرور نور نه شي ویلای «500، ستونزه شوه.» نو یوازینۍ لاره دا ده چې TCP اړیکه په TCP RST پرې کړي، څو کلاینټ پوه شي چې ځواب نیمګړی پاتې شو."
+    "ps": "دلته د ټوټه ټوټه لېږد یوه ستونزه ښکاري: سرلیکونه (Headers)، یعنې 200 OK، لا دمخه تللي دي! که ډېټابېس د بهیر په منځ کې ولوېږي، سرور نور نه شي ویلای «500، ستونزه شوه.» نو یوازینۍ لاره دا ده چې TCP اړیکه په TCP RST پرې کړي، څو غوښتونکی (Client) پوه شي چې ځواب نیمګړی پاتې شو."
   },
   "On successful completion, server emits chunk size 0\r\n followed by trailing headers containing a SHA-256 integrity hash of the streamed content.": {
-    "ps": "کله چې ټول ریکارډونه ولېږل شي، سرور یوه صفر اندازه ټوټه لېږي (0\\r\\n)، چې ښيي «ځواب پای ته ورسېد.» ورپسې وروستي هېډرونه (trailers) راځي چې د ټولې ډیټا SHA-256 هش پکې وي، څو کلاینټ وګوري چې ډیټا روغه رسېدلې."
+    "ps": "کله چې ټول ریکارډونه ولېږل شي، سرور یوه صفر اندازه ټوټه لېږي (0\\r\\n)، چې ښيي «ځواب پای ته ورسېد.» ورپسې وروستي سرلیکونه (Trailers) راځي چې د ټولو معلوماتو SHA-256 هش پکې وي، څو غوښتونکی (Client) وګوري چې معلومات روغ رسېدلي دي."
   },
   "Client invokes unary RPC GetOrder(order_id=1042). gRPC sends an HTTP/2 HEADERS frame with content-type: application/grpc and a DATA frame carrying the 5-byte length prefix and binary Protobuf payload.": {
-    "ps": "کلاینټ یو فنکشن غواړي، GetOrder(order_id=1042)، لکه په خپل پروګرام کې چې یې غواړي. gRPC دا په HTTP/2 بدلوي: یو HEADERS فریم چې content-type: application/grpc پکې دی، او یو DATA فریم چې پارامترونه پکې په باینري Protobuf بڼه دي، او 5 بایټه سرلیک یې اوږدوالی ښيي."
+    "ps": "غوښتونکی (Client) یو فنکشن غواړي، GetOrder(order_id=1042)، لکه په خپل پروګرام کې چې یې غواړي. gRPC دا په HTTP/2 بدلوي: یو HEADERS فریم چې content-type: application/grpc پکې دی، او یو DATA فریم چې پارامترونه پکې په باینري Protobuf بڼه دي، او 5 بایټه سرلیک (Header) یې اوږدوالی ښيي."
   },
   "Server processes request and returns HTTP/2 HEADERS (:status 200), DATA (Protobuf OrderResponse), and trailing HEADERS with grpc-status: 0 (OK).": {
     "ps": "سرور غوښتنه ترسره کوي او ځواب لېږي: لومړی HTTP/2 HEADERS (:status 200)، بیا DATA چې پایله (OrderResponse) پکې په Protobuf بڼه ده، او په پای کې trailers چې grpc-status: 0 (OK) وايي، یعنې «فنکشن بریالی و.»"
   },
   "Client requests non-existent order #9999. In gRPC, the HTTP status is still 200 OK, but the trailing headers convey canonical status 5 (NOT_FOUND) with an error description.": {
-    "ps": "کلاینټ د #9999 فرمایش غواړي چې شتون نه لري. په gRPC کې HTTP حالت لا هم 200 OK وي، ځکه لېږد سم شوی؛ د فنکشن اصلي پایله په trailers کې راځي: حالت 5 (NOT_FOUND) او د ستونزې تشریح. په دې ډول د شبکې ستونزې او د پروګرام ستونزې سره نه ګډېږي."
+    "ps": "غوښتونکی (Client) د #9999 فرمایش غواړي چې شتون نه لري. په gRPC کې HTTP حالت لا هم 200 OK وي، ځکه لېږد سم شوی؛ د فنکشن اصلي پایله په trailers کې راځي: حالت 5 (NOT_FOUND) او د ستونزې تشریح. په دې ډول د شبکې ستونزې او د پروګرام ستونزې سره نه ګډېږي."
   },
   "Client sets a strict deadline with grpc-timeout: 20m (20 ms). When the database query takes too long, the client cancels the call by sending HTTP/2 RST_STREAM and raises DEADLINE_EXCEEDED (code 4).": {
-    "ps": "کلاینټ وايي: «که تر 20 ملي ثانیو ځواب رانه شي، نه یې غواړم» (grpc-timeout: 20m). د ډېټابېس پوښتنه ډېر وخت نیسي، نو کلاینټ د HTTP/2 RST_STREAM په لېږلو غوښتنه لغوه کوي او DEADLINE_EXCEEDED (کوډ 4) ښيي. سرور هم پوهېږي چې نور کار ته اړتیا نشته."
+    "ps": "غوښتونکی (Client) وايي: «که تر 20 ملي ثانیو ځواب رانه شي، نه یې غواړم» (grpc-timeout: 20m). د ډېټابېس پوښتنه ډېر وخت نیسي، نو غوښتونکی د HTTP/2 RST_STREAM په لېږلو غوښتنه لغوه کوي او DEADLINE_EXCEEDED (کوډ 4) ښيي. سرور هم پوهېږي چې نور کار ته اړتیا نشته."
   },
   "TLS ALPN NEGOTIATED: h2": {
     "ps": "TLS ALPN وټاکل شو: h2"
@@ -519,7 +519,7 @@
     "ps": "بهیر 5 لغوه شو: RST_STREAM"
   },
   "QUIC 1-RTT HANDSHAKE COMPLETE": {
-    "ps": "د QUIC 1-RTT لاس ورکول بشپړ شو"
+    "ps": "د QUIC 1-RTT د اړیکې جوړول (Handshake) بشپړ شو"
   },
   "STREAM 4 LOST · ZERO IMPACT ON STREAM 0": {
     "ps": "بهیر 4 ورک شو · پر بهیر 0 هېڅ اغېز نه لري"
@@ -534,7 +534,7 @@
     "ps": "WEBSOCKET ته واوښت"
   },
   "CLIENT FRAME: XOR-MASKED": {
-    "ps": "د کلاینټ فریم: په XOR پټ شوی"
+    "ps": "د غوښتونکي (Client) فریم: په XOR پټ شوی"
   },
   "PING LOST · HEARTBEAT TIMEOUT": {
     "ps": "PING ورک شو · د زړه درزا وخت پوره شو"
@@ -600,7 +600,7 @@
     "ps": "RST_STREAM / ورکېدل"
   },
   "QUIC Handshake (1-RTT)": {
-    "ps": "د QUIC لاس ورکول (1-RTT)"
+    "ps": "د QUIC د اړیکې جوړول (Handshake) په 1-RTT کې"
   },
   "Stream 0 (HTML)": {
     "ps": "بهیر 0 (HTML)"
@@ -615,7 +615,7 @@
     "ps": "اوښتل (HTTP 101)"
   },
   "Client Frame (Masked)": {
-    "ps": "د کلاینټ فریم (پټ شوی)"
+    "ps": "د غوښتونکي (Client) فریم: پټ شوی"
   },
   "Server Frame (Unmasked)": {
     "ps": "د سرور فریم (ښکاره)"
@@ -645,7 +645,7 @@
     "ps": "HTTP غوښتنه"
   },
   "Chunked Data (Hex Sizes)": {
-    "ps": "ټوټه ټوټه ډیټا (اندازې په هېکس)"
+    "ps": "ټوټه ټوټه معلومات (اندازې په هېکس)"
   },
   "Loss / Mid-Stream Error": {
     "ps": "ورکېدل / د بهیر په منځ کې ستونزه"
@@ -678,7 +678,7 @@
     "ps": "د TLS اضافه برخه"
   },
   "Round Trips": {
-    "ps": "د تګ او راتګ پړاوونه"
+    "ps": "تګ او راتګونه (Round trips)"
   },
   "Preface": {
     "ps": "سریزه"
@@ -711,7 +711,7 @@
     "ps": "کمزوري"
   },
   "Client Action": {
-    "ps": "د کلاینټ کړنه"
+    "ps": "د غوښتونکي (Client) کړنه"
   },
   "Resolution": {
     "ps": "حل‌لاره"
@@ -732,13 +732,13 @@
     "ps": "لومړنی DCID"
   },
   "Handshake Round Trips": {
-    "ps": "د اړیکې جوړولو تګ او راتګونه"
+    "ps": "د اړیکې جوړولو (Handshake) تګ او راتګونه"
   },
   "Stream 4": {
     "ps": "بهیر 4"
   },
   "Header Form": {
-    "ps": "د سرلیک بڼه"
+    "ps": "د سرلیک (Header) بڼه"
   },
   "Stream 0 Delivery": {
     "ps": "د بهیر 0 لېږد"
@@ -756,22 +756,22 @@
     "ps": "د بهیر 4 د معلوماتو موقعیت (Offset)"
   },
   "Old Client IP": {
-    "ps": "د کلاینټ پخوانۍ IP پته"
+    "ps": "د غوښتونکي (Client) پخوانۍ IP پته"
   },
   "New Client IP": {
-    "ps": "د کلاینټ نوې IP پته"
+    "ps": "د غوښتونکي (Client) نوې IP پته"
   },
   "Connection ID": {
     "ps": "Connection ID"
   },
   "Client Masking": {
-    "ps": "د کلاینټ د فریم پټول (Masking)"
+    "ps": "د غوښتونکي (Client) د فریم پټول (Masking)"
   },
   "Handshake Request": {
-    "ps": "د اړیکې جوړولو غوښتنه"
+    "ps": "د اړیکې جوړولو (Handshake) غوښتنه"
   },
   "Handshake Response": {
-    "ps": "د اړیکې جوړولو ځواب"
+    "ps": "د اړیکې جوړولو (Handshake) ځواب"
   },
   "Key Negotiation": {
     "ps": "د کیلي په اړه هوکړه"
@@ -804,7 +804,7 @@
     "ps": "د خدمت د کیفیت کچې (QoS)"
   },
   "Client ID": {
-    "ps": "د کلاینټ پېژند (ID)"
+    "ps": "د غوښتونکي (Client) پېژند (ID)"
   },
   "Keep Alive": {
     "ps": "د اړیکې ژوندی ساتل (Keep Alive)"
@@ -864,10 +864,10 @@
     "ps": "لامل"
   },
   "Client State": {
-    "ps": "د کلاینټ حالت"
+    "ps": "د غوښتونکي (Client) حالت"
   },
   "Header Sent": {
-    "ps": "لېږل شوی سرلیک"
+    "ps": "لېږل شوی سرلیک (Header)"
   },
   "Resume Event": {
     "ps": "د بهیر د بیا پیل پېښه"
@@ -903,7 +903,7 @@
     "ps": "د تېروتنې د راپور ورکولو لاره"
   },
   "Client Defense": {
-    "ps": "د کلاینټ د ساتنې لاره"
+    "ps": "د غوښتونکي (Client) د ساتنې لاره"
   },
   "Terminal Chunk": {
     "ps": "وروستۍ ټوټه"
@@ -951,7 +951,7 @@
     "ps": "بهیرونه 1، 3، 5"
   },
   "1 TCP + TLS Handshake": {
-    "ps": "1 TCP + TLS لاس ورکول"
+    "ps": "1 TCP + TLS د اړیکې جوړول (Handshake)"
   },
   "Zero HTTP head-of-line blocking": {
     "ps": "د HTTP د لیکې د سر بندښت نشته"
@@ -1008,7 +1008,7 @@
     "ps": "UDP پورټ 443"
   },
   "Short Header (1-RTT)": {
-    "ps": "لنډ هېډر (1-RTT)"
+    "ps": "لنډ سرلیک (Short Header) په 1-RTT کې"
   },
   "Immediate (Rendered)": {
     "ps": "سمدستي (وښودل شو)"
@@ -1059,7 +1059,7 @@
     "ps": "1 (4 بایټه XOR کیلي)"
   },
   "Server to Client (Push)": {
-    "ps": "له سرور څخه کلاینټ ته (Push)"
+    "ps": "له سرور څخه غوښتونکي (Client) ته (Push)"
   },
   "0 (Unmasked)": {
     "ps": "0 (پټ شوی نه دی)"
@@ -1128,7 +1128,7 @@
     "ps": "HTTP/1.1 یا HTTP/2"
   },
   "Unidirectional (Server to Client)": {
-    "ps": "یو اړخیز (له سرور څخه کلاینټ ته)"
+    "ps": "یو اړخیز: له سرور څخه غوښتونکي (Client) ته"
   },
   "Native browser auto-reconnect with Last-Event-ID": {
     "ps": "براوزر پخپله بیا وصلېږي، له Last-Event-ID سره"
@@ -1143,7 +1143,7 @@
     "ps": "په منظم ډول د colon یادونې (:keepalive)"
   },
   "Last-Event-ID HTTP header": {
-    "ps": "د Last-Event-ID HTTP هېډر"
+    "ps": "د Last-Event-ID HTTP سرلیک (Header)"
   },
   "Plain text lines": {
     "ps": "ساده متني کرښې"
@@ -1188,16 +1188,16 @@
     "ps": "د TCP SACK له لارې بیا لېږل"
   },
   "Headers already committed as 200 OK": {
-    "ps": "هېډرونه لا دمخه د 200 OK په توګه تللي"
+    "ps": "سرلیکونه (Headers) لا دمخه د 200 OK په توګه تللي"
   },
   "TCP RST abruptly tears down stream": {
     "ps": "TCP RST بهیر ناڅاپه پرې کوي"
   },
   "Recognizes truncated body": {
-    "ps": "نیمګړې ډیټا پېژني"
+    "ps": "نیمګړي معلومات پېژني"
   },
   "Cryptographic verification of streamed stream": {
-    "ps": "د لېږل شوې ډیټا کوډي کتنه"
+    "ps": "د لېږل شویو معلوماتو کوډي کتنه"
   },
   "50051 (or 443)": {
     "ps": "50051 (یا 443)"
@@ -1206,7 +1206,7 @@
     "ps": "HTTP/2 (باینري فریمونه)"
   },
   "5-byte prefix (Compressed flag + Length)": {
-    "ps": "5 بایټه سرلیک (د فشرده کولو نښه + اوږدوالی)"
+    "ps": "5 بایټه سرلیک (Header): د فشرده کولو نښه + اوږدوالی"
   },
   "16 canonical gRPC status codes in trailers": {
     "ps": "په trailers کې د gRPC 16 معیاري حالت کوډونه"
@@ -1218,10 +1218,10 @@
     "ps": "په trailers کې grpc-status او grpc-message"
   },
   "grpc-timeout header with RST_STREAM cancel": {
-    "ps": "د grpc-timeout هېډر، له RST_STREAM سره لغوه کول"
+    "ps": "د grpc-timeout سرلیک (Header)، له RST_STREAM سره لغوه کول"
   },
   "Unary, Client/Server streaming, Bidirectional": {
-    "ps": "یو ځلی (Unary)، د کلاینټ/سرور بهیر، دوه اړخیز"
+    "ps": "یو ځلی (Unary)، د غوښتونکي (Client) یا سرور بهیر، دوه اړخیز"
   },
   "Field 1 (order_id: 1042)": {
     "ps": "لومړۍ برخه (order_id: 1042)"
@@ -1278,7 +1278,7 @@
     "ps": "کوډ: CANCEL (0x8)"
   },
   "Handshake keys derived": {
-    "ps": "د لاس ورکولو کیلي جوړې شوې"
+    "ps": "د اړیکې جوړولو (Handshake) کیلي جوړې شوې"
   },
   "HEADERS: Stream 0 (HTML)": {
     "ps": "HEADERS: بهیر 0 (HTML)"
@@ -1287,10 +1287,10 @@
     "ps": "HEADERS: بهیر 4 (انځور)"
   },
   "HTML Data (500 B)": {
-    "ps": "د HTML ډیټا (500 B)"
+    "ps": "د HTML معلومات (500 B)"
   },
   "Image Data (1200 B)": {
-    "ps": "د انځور ډیټا (1200 B)"
+    "ps": "د انځور معلومات (1200 B)"
   },
   "ACK Packet #3 (Stream 0)": {
     "ps": "ACK پاکټ #3 (بهیر 0)"
@@ -1299,13 +1299,13 @@
     "ps": "NACK پاکټ #4 (بهیر 4)"
   },
   "Image Data Resent": {
-    "ps": "د انځور ډیټا بیا ولېږل شوه"
+    "ps": "د انځور معلومات بیا ولېږل شول"
   },
   "New Packet #5": {
     "ps": "نوی پاکټ #5"
   },
   "Client IP changed to 10.42.18.90": {
-    "ps": "د کلاینټ IP په 10.42.18.90 بدله شوه"
+    "ps": "د غوښتونکي (Client) IP په 10.42.18.90 بدله شوه"
   },
   "Path validated": {
     "ps": "لاره وکتل شوه"
@@ -1362,7 +1362,7 @@
     "ps": "دویمه ټوټه بېرته راغله"
   },
   "Delivered to client": {
-    "ps": "کلاینټ ته ورسېد"
+    "ps": "غوښتونکي (Client) ته ورسېد"
   },
   "Terminal chunk: 0": {
     "ps": "وروستۍ ټوټه: 0"
@@ -1383,7 +1383,7 @@
     "ps": "ښيي چې دا frame د کوم stream دی (stream 0 د کنټرول لپاره دی)."
   },
   "Long headers used during handshake; short headers for 1-RTT application data.": {
-    "ps": "د handshake پر مهال long header کارېږي؛ د 1-RTT اپلېکېشن ډیټا لپاره short header."
+    "ps": "د اړیکې جوړولو (Handshake) پر مهال اوږد سرلیک (Long Header) کارېږي؛ د 1-RTT اپلېکېشن معلوماتو لپاره لنډ سرلیک (Short Header)."
   },
   "QUIC Version 1 (RFC 9000).": {
     "ps": "QUIC نسخه 1 (RFC 9000)."
